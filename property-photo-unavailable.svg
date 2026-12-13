@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Property photo unavailable</title>
+  <desc id="description">A simple HouseTree illustration used when a property photo cannot be loaded.</desc>
+  <rect width="1200" height="800" fill="#edf4ef"/>
+  <circle cx="950" cy="170" r="95" fill="#d9f9e9"/>
+  <path d="M0 590c165-65 274-63 432 0s269 63 425 0 237-68 343-28v238H0Z" fill="#dbe9df"/>
+  <path d="m341 407 259-218 259 218v229H341Z" fill="#fff" stroke="#9bb6a5" stroke-width="18" stroke-linejoin="round"/>
+  <path d="m295 422 305-256 305 256" fill="none" stroke="#078e65" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 636V472a52 52 0 0 1 104 0v164M396 458h95v82h-95zM708 458h95v82h-95z" fill="#d9f9e9" stroke="#9bb6a5" stroke-width="16" stroke-linejoin="round"/>
+  <rect x="337" y="674" width="526" height="68" rx="34" fill="#062e25"/>
+  <text x="600" y="719" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">Property photo unavailable</text>
+</svg>
