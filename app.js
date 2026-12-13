@@ -180,11 +180,11 @@ document.addEventListener("error", (event) => {
 }, true);
 
 function brandMark() {
-  return `<span class="brand-mark" aria-hidden="true"><img src="/logo/housetree.svg" alt=""></span>`;
+  return `<span class="brand-mark"><img src="/logo/housetree-logo.png" alt="HouseTree"></span>`;
 }
 
 function brand(extraClass = "") {
-  return `<a class="brand ${extraClass}" href="/" data-route aria-label="HouseTree home">${brandMark()}<span class="brand-name">House<span>Tree</span></span></a>`;
+  return `<a class="brand ${extraClass}" href="/" data-route aria-label="HouseTree home">${brandMark()}</a>`;
 }
 
 function header() {
@@ -282,7 +282,7 @@ function homePage() {
       <div class="hero-inner">
         <div>
           <p class="eyebrow">Pakistan's transparent property workflow</p>
-          <h1>Property deals,<br><span>made clear.</span></h1>
+          <div class="hero-heading"><img class="hero-brand" src="/logo/housetree-logo.png" alt="HouseTree logo"><h1>Property deals,<br><span>made clear.</span></h1></div>
           <p class="hero-copy">Explore property listings, connect with owners and agents, and follow every request until the deal is officially closed.</p>
           <div class="hero-actions">
             <a class="button button-dark" href="/properties" data-route>Browse properties <span aria-hidden="true">→</span></a>
